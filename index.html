@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mekdes Nigatu | Information Systems Student &amp; Web Designer</title>
+  <meta name="description" content="Portfolio of Mekdes Nigatu, a third-year Information Systems student at Wollo University with a passion for theatrical art.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23FFFFFF'%3EMN%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Bodoni Moda (headings, playbill feel) and Figtree (body). Fallbacks are set in CSS. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Apply the saved theme before the page paints, to avoid a flash. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Mekdes Nigatu, home">
+        <span class="brand-mark" aria-hidden="true">MN</span>
+        <span class="brand-name">Mekdes Nigatu</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 13.2A8.5 8.5 0 0 1 10.8 3a.7.7 0 0 0-.9-.9A10 10 0 1 0 21.9 14a.7.7 0 0 0-.9-.8Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></g></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HOME ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-spot" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="greeting" id="greeting">Hello, I'm</p>
+          <h1 id="hero-title">Mekdes<br>Nigatu</h1>
+          <p class="hero-role">Third-year Information Systems student at Wollo University, with a deep passion for theatrical art.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View my projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <figure class="hero-photo">
+          <div class="arch">
+            <img src="images/mekdes.jpg" width="640" height="640" alt="Portrait of Mekdes Nigatu, smiling, in a black pearl-embellished knit top against a soft mauve backdrop" fetchpriority="high">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title">About me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead">I am a third-year Information Systems student driven by a deep passion for theatrical art.</p>
+            <p>Structured digital systems and the expressive world of theatre might seem like opposites on the surface, but both have shaped how I observe the world, solve problems, and connect with people.</p>
+            <p>At Wollo University I am building a foundation in systems analysis, databases, and digital design. Outside the classroom, I keep teaching myself web design, information organization, and modern software tools so I can bring creative and practical ideas to life online.</p>
+          </div>
+
+          <aside class="about-facts" aria-label="Quick facts">
+            <dl>
+              <div><dt>Studying</dt><dd>Information Systems, third year</dd></div>
+              <div><dt>University</dt><dd>Wollo University, Kombolcha Institute of Technology</dd></div>
+              <div><dt>Based in</dt><dd>Kombolcha, Ethiopia</dd></div>
+              <div><dt>Interests</dt><dd>Theatrical art, web design, systems and databases</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title">Skills</h2>
+        <div class="skills-grid">
+
+          <div class="skills-block">
+            <h3>Technical skills</h3>
+            <ul class="bars">
+              <!-- data-level is the percentage the bar fills to. Edit these numbers to match your real level. -->
+              <li><div class="bar-head"><span>HTML</span><span class="bar-val">80%</span></div><div class="bar" role="progressbar" aria-label="HTML" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar-fill" data-level="80"></span></div></li>
+              <li><div class="bar-head"><span>CSS</span><span class="bar-val">75%</span></div><div class="bar" role="progressbar" aria-label="CSS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span class="bar-fill" data-level="75"></span></div></li>
+              <li><div class="bar-head"><span>JavaScript</span><span class="bar-val">65%</span></div><div class="bar" role="progressbar" aria-label="JavaScript" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span class="bar-fill" data-level="65"></span></div></li>
+              <li><div class="bar-head"><span>Databases</span><span class="bar-val">70%</span></div><div class="bar" role="progressbar" aria-label="Databases" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span class="bar-fill" data-level="70"></span></div></li>
+              <li><div class="bar-head"><span>C++</span><span class="bar-val">60%</span></div><div class="bar" role="progressbar" aria-label="C++" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><span class="bar-fill" data-level="60"></span></div></li>
+              <li><div class="bar-head"><span>Java</span><span class="bar-val">60%</span></div><div class="bar" role="progressbar" aria-label="Java" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><span class="bar-fill" data-level="60"></span></div></li>
+              <li><div class="bar-head"><span>C#</span><span class="bar-val">55%</span></div><div class="bar" role="progressbar" aria-label="C sharp" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55"><span class="bar-fill" data-level="55"></span></div></li>
+            </ul>
+          </div>
+
+          <div class="skills-block">
+            <h3>Soft skills</h3>
+            <ul class="chips">
+              <li>Communication</li>
+              <li>Creativity</li>
+              <li>Public speaking</li>
+              <li>Teamwork</li>
+              <li>Problem solving</li>
+            </ul>
+            <p class="skills-note">Theatre trains attention to an audience. I bring that habit to interface design: every screen should make sense to the person using it.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title">Projects</h2>
+
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="filter" data-filter="academic" aria-pressed="false">Academic</button>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+
+          <article class="project" data-category="web">
+            <div class="project-top">
+              <span class="status status-done">Completed</span>
+              <span class="project-type">Web</span>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive portfolio built from scratch to present my background, skills, and work, with dark and light themes.</p>
+            <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <button type="button" class="link-btn" data-project="portfolio">View details</button>
+          </article>
+
+          <article class="project" data-category="academic">
+            <div class="project-top">
+              <span class="status status-done">Completed</span>
+              <span class="project-type">Academic</span>
+            </div>
+            <h3>Academic Systems Project</h3>
+            <p>A team project taken from user requirements and system modeling through to a working prototype shown to peers and instructors.</p>
+            <ul class="tags"><li>Systems analysis</li><li>Modeling</li><li>Prototyping</li></ul>
+            <button type="button" class="link-btn" data-project="academic">View details</button>
+          </article>
+
+          <article class="project" data-category="web">
+            <div class="project-top">
+              <span class="status status-next">Planned</span>
+              <span class="project-type">Web</span>
+            </div>
+            <h3>Theatre Show Listings</h3>
+            <p>A planned web app to browse upcoming shows, filter them by category, and request tickets through a validated form.</p>
+            <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <button type="button" class="link-btn" data-project="theatre">View details</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section section-alt" id="education" aria-labelledby="education-title">
+      <div class="container narrow">
+        <h2 id="education-title" class="section-title">Education</h2>
+        <ol class="timeline">
+          <li>
+            <h3>Wollo University, Kombolcha Institute of Technology</h3>
+            <p class="meta">Department of Information Systems, College of Informatics · Third year</p>
+            <p>Core technical and analytical coursework: systems analysis, databases, digital design, and Internet Programming I.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section" id="achievements" aria-labelledby="ach-title">
+      <div class="container">
+        <h2 id="ach-title" class="section-title">Achievements</h2>
+        <div class="ach-list">
+          <article class="ach">
+            <h3>Advancing to third year in Information Systems</h3>
+            <p>Progressing through core technical and analytical coursework while building a strong foundation in systems analysis, databases, and digital design.</p>
+          </article>
+          <article class="ach">
+            <h3>Collaborative systems and development projects</h3>
+            <p>Contributed to end-to-end academic projects, from gathering user requirements and modeling system architecture to presenting functional prototypes to peers and instructors.</p>
+          </article>
+          <article class="ach">
+            <h3>Continuous digital skill growth</h3>
+            <p>Independently expanded technical skills in web design, information organization, and modern software tools to bring creative and practical ideas to life online.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title">Contact</h2>
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <p class="lead">Have a question, a project idea, or a show to tell me about? Send a message.</p>
+            <ul class="contact-list">
+              <li><span class="label">Email</span><a href="mailto:nigatum688@gmail.com">nigatum688@gmail.com</a></li>
+              <li><span class="label">Phone</span><a href="tel:+251983158812">0983 158 812</a></li>
+              <li><span class="label">Telegram</span><a href="https://t.me/markan5244" target="_blank" rel="noopener noreferrer">@markan5244</a></li>
+              <li><span class="label">Location</span><span>Kombolcha, Ethiopia</span></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required minlength="2" maxlength="60">
+              <p class="error" id="name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">Your email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <p class="error" id="email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="">Choose a subject</option>
+                <option>Project or collaboration</option>
+                <option>Question about my work</option>
+                <option>Theatre or events</option>
+                <option>Something else</option>
+              </select>
+              <p class="error" id="subject-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required minlength="10" maxlength="600"></textarea>
+              <div class="field-foot">
+                <p class="error" id="message-error" aria-live="polite"></p>
+                <span class="counter" id="counter">0 / 600</span>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Mekdes Nigatu. Built with HTML, CSS, and JavaScript.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT DETAILS MODAL ============ -->
+  <dialog id="project-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-body">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <p class="modal-status" id="modal-status"></p>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <h4>What this project shows</h4>
+      <ul id="modal-points"></ul>
+      <h4>Technologies and methods</h4>
+      <ul class="tags" id="modal-tags"></ul>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
